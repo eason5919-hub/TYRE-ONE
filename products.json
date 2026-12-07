@@ -4043,7 +4043,7 @@
     "PHOTO": "AERIX RS01",
     "PHOTO_URL": "https://drive.google.com/file/d/11PvThly72UWxeJcbq8Hr49pGDf_gHAgi/view?usp=sharing",
     "PRICE": "172.60",
-    "QTY": 56,
+    "QTY": 40,
     "STATUS": "Limited",
     "rowColor": "",
     "statusBgColor": "#FFF2CC",
@@ -4243,21 +4243,6 @@
     "rowColor": "#DFEBF7",
     "statusBgColor": "#FFC7CE",
     "statusFontColor": "#9C0006"
-  },
-  {
-    "sku": "TYRE-506-APLUS-VIETNAM-225-45R17-Z-AERIX-RS01-94Y-XL-Y26",
-    "Brand": "APLUS",
-    "DisplayBrand": "APLUS VIETNAM",
-    "CategoryBrand": "APLUS VIETNAM",
-    "Product Descriptions": "225/45R17(Z) AERIX RS01(94Y XL) [Y26]",
-    "PHOTO": "AERIX RS01",
-    "PHOTO_URL": "https://drive.google.com/file/d/11PvThly72UWxeJcbq8Hr49pGDf_gHAgi/view?usp=sharing",
-    "PRICE": "160.90",
-    "QTY": 8,
-    "STATUS": "Limited",
-    "rowColor": "#DFEBF7",
-    "statusBgColor": "#FFF2CC",
-    "statusFontColor": "#000000"
   },
   {
     "sku": "TYRE-507-ARDENT-225-45R17-Z-PROMIX-AP01-94W-XL-Y26",
@@ -5468,7 +5453,7 @@
     "PHOTO": "ROCK 525",
     "PHOTO_URL": "https://drive.google.com/file/d/11ethJHnz0zyaKVYOhh_pDVveaiFonUin/view?usp=sharing",
     "PRICE": "246.60",
-    "QTY": 22,
+    "QTY": 18,
     "STATUS": "Limited",
     "rowColor": "#E2F0D9",
     "statusBgColor": "#FFF2CC",
@@ -6778,21 +6763,6 @@
     "rowColor": "#DFEBF7",
     "statusBgColor": "#FFF2CC",
     "statusFontColor": "#000000"
-  },
-  {
-    "sku": "TYRE-826-APLUS-VIETNAM-265-50R20-Z-AERIX-RS01-111W-XL-Y26",
-    "Brand": "APLUS",
-    "DisplayBrand": "APLUS VIETNAM",
-    "CategoryBrand": "APLUS VIETNAM",
-    "Product Descriptions": "265/50R20(Z) AERIX RS01 (111W XL) [Y26]",
-    "PHOTO": "AERIX RS01",
-    "PHOTO_URL": "https://drive.google.com/file/d/11PvThly72UWxeJcbq8Hr49pGDf_gHAgi/view?usp=sharing",
-    "PRICE": "341.20",
-    "QTY": 4,
-    "STATUS": "Very Limited",
-    "rowColor": "#DFEBF7",
-    "statusBgColor": "#FFC7CE",
-    "statusFontColor": "#9C0006"
   },
   {
     "sku": "TYRE-827-RAUFFAN-265-55R20-FORZAR-R4-113V-XL-Y26",
