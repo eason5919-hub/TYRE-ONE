@@ -6128,11 +6128,11 @@
     "PHOTO": "A 610",
     "PHOTO_URL": "https://drive.google.com/file/d/1R29cxrAAZcMcPtgh-OJZQqRSTtXi5I0J/view?usp=sharing",
     "PRICE": "227.60",
-    "QTY": 5,
-    "STATUS": "Limited",
+    "QTY": 4,
+    "STATUS": "Very Limited",
     "rowColor": "",
-    "statusBgColor": "#FFF2CC",
-    "statusFontColor": "#000000"
+    "statusBgColor": "#FFC7CE",
+    "statusFontColor": "#9C0006"
   },
   {
     "sku": "TYRE-752-ROCKBLADE-245-45R19-ROCK-525-102W-XL-Y26",
@@ -6338,7 +6338,7 @@
     "PHOTO": "A 610",
     "PHOTO_URL": "https://drive.google.com/file/d/1R29cxrAAZcMcPtgh-OJZQqRSTtXi5I0J/view?usp=sharing",
     "PRICE": "262.10",
-    "QTY": 11,
+    "QTY": 10,
     "STATUS": "Limited",
     "rowColor": "#E2F0D9",
     "statusBgColor": "#FFF2CC",
