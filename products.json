@@ -3458,11 +3458,11 @@
     "PHOTO": "SHREDDER AT",
     "PHOTO_URL": "https://drive.google.com/file/d/1Y9vK8urDm4b37y4t6akJyBVH9dDfG0Sd/view?usp=sharing",
     "PRICE": "299.20",
-    "QTY": 6,
-    "STATUS": "Limited",
+    "QTY": 2,
+    "STATUS": "Very Limited",
     "rowColor": "",
-    "statusBgColor": "#FFF2CC",
-    "statusFontColor": "#000000"
+    "statusBgColor": "#FFC7CE",
+    "statusFontColor": "#9C0006"
   },
   {
     "sku": "TYRE-420-CHUANSHI-LT265-75R16-STX-M-T-CM1-123-120Q-10PR-Y24",
