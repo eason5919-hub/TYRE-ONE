@@ -953,7 +953,7 @@
     "PHOTO": "ASTRAR R2",
     "PHOTO_URL": "https://drive.google.com/file/d/1MyuHT8_66Q3GGKMyPkGHrx8ltMZCXNGS/view?usp=sharing",
     "PRICE": "93.20",
-    "QTY": 51,
+    "QTY": 52,
     "STATUS": "Limited",
     "rowColor": "",
     "statusBgColor": "#FFF2CC",
@@ -2183,11 +2183,11 @@
     "PHOTO": "SHREDDER MT",
     "PHOTO_URL": "https://drive.google.com/file/d/1zZZ3qDMRewNA5XT6xrEPDZM3NJji-_Zh/view?usp=sharing",
     "PRICE": "478.90",
-    "QTY": 4,
-    "STATUS": "Very Limited",
+    "QTY": 6,
+    "STATUS": "Limited",
     "rowColor": "",
-    "statusBgColor": "#FFC7CE",
-    "statusFontColor": "#9C0006"
+    "statusBgColor": "#FFF2CC",
+    "statusFontColor": "#000000"
   },
   {
     "sku": "TYRE-279-APLUS-35X12-50R15LT-POR-MUD-TERRAIN-A929-113Q-6PR-Y26",
