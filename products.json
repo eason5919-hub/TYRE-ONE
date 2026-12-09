@@ -173,10 +173,10 @@
     "PHOTO": "ROCK 555",
     "PHOTO_URL": "https://drive.google.com/file/d/1AGefqjTD_URkGJQ1sgzzEj6NqOqmxzYp/view?usp=sharing",
     "PRICE": "87.90",
-    "QTY": 103,
-    "STATUS": "Available",
+    "QTY": 93,
+    "STATUS": "Limited",
     "rowColor": "#DFEBF7",
-    "statusBgColor": "#C6E0B4",
+    "statusBgColor": "#FFF2CC",
     "statusFontColor": "#000000"
   },
   {
@@ -2453,11 +2453,11 @@
     "PHOTO": "ROCK 515",
     "PHOTO_URL": "https://drive.google.com/file/d/1FwBHeY-UI3a4fplR_U-cnlly1MNYkCfU/view?usp=sharing",
     "PRICE": "133.90",
-    "QTY": 8,
-    "STATUS": "Limited",
+    "QTY": 4,
+    "STATUS": "Very Limited",
     "rowColor": "#DFEBF7",
-    "statusBgColor": "#FFF2CC",
-    "statusFontColor": "#000000"
+    "statusBgColor": "#FFC7CE",
+    "statusFontColor": "#9C0006"
   },
   {
     "sku": "TYRE-313-HILO-205-45R16-Z-VANTAGE-XU1-87W-Y26",
@@ -2633,7 +2633,7 @@
     "PHOTO": "ROCK 555",
     "PHOTO_URL": "https://drive.google.com/file/d/1AGefqjTD_URkGJQ1sgzzEj6NqOqmxzYp/view?usp=sharing",
     "PRICE": "116.40",
-    "QTY": 182,
+    "QTY": 170,
     "STATUS": "Available",
     "rowColor": "",
     "statusBgColor": "#C6E0B4",
@@ -3068,7 +3068,7 @@
     "PHOTO": "ALL ROAD T/A",
     "PHOTO_URL": "https://drive.google.com/file/d/1pzn9YFU49TG9qJfaZ9xH4isQ3rjBHLod/view?usp=sharing",
     "PRICE": "245.20",
-    "QTY": 15,
+    "QTY": 13,
     "STATUS": "Limited",
     "rowColor": "",
     "statusBgColor": "#FFF2CC",
