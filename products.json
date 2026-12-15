@@ -2250,21 +2250,6 @@
     "statusFontColor": "#000000"
   },
   {
-    "sku": "TYRE-305-APLUS-VIETNAM-195-55R16-AERIX-FS01-87V-Y26",
-    "Brand": "APLUS",
-    "DisplayBrand": "APLUS VIETNAM",
-    "CategoryBrand": "APLUS VIETNAM",
-    "Product Descriptions": "195/55R16 AERIX FS01 (87V) [Y26]",
-    "PHOTO": "AERIX FS01",
-    "PHOTO_URL": "https://drive.google.com/file/d/1AfOpaeO3IaOylIvvOd9m6dNYx65Iy8gz/view?usp=sharing",
-    "PRICE": "134.80",
-    "QTY": 4,
-    "STATUS": "Very Limited",
-    "rowColor": "#E2F0D9",
-    "statusBgColor": "#FFC7CE",
-    "statusFontColor": "#9C0006"
-  },
-  {
     "sku": "TYRE-313-HILO-205-45R16-Z-VANTAGE-XU1-87W-Y26",
     "Brand": "HILO",
     "DisplayBrand": "HILO",
@@ -2443,21 +2428,6 @@
     "rowColor": "",
     "statusBgColor": "#FFF2CC",
     "statusFontColor": "#000000"
-  },
-  {
-    "sku": "TYRE-335-APLUS-VIETNAM-205-55R16-AERIX-FS01-91V-Y26",
-    "Brand": "APLUS",
-    "DisplayBrand": "APLUS VIETNAM",
-    "CategoryBrand": "APLUS VIETNAM",
-    "Product Descriptions": "205/55R16 AERIX FS01 (91V) [Y26]",
-    "PHOTO": "AERIX FS01",
-    "PHOTO_URL": "https://drive.google.com/file/d/1AfOpaeO3IaOylIvvOd9m6dNYx65Iy8gz/view?usp=sharing",
-    "PRICE": "132.50",
-    "QTY": 1,
-    "STATUS": "Very Limited",
-    "rowColor": "",
-    "statusBgColor": "#FFC7CE",
-    "statusFontColor": "#9C0006"
   },
   {
     "sku": "TYRE-337-RAUFFAN-205-55R16-ASTRAR-R2-91V-Y26",
@@ -4658,7 +4628,7 @@
     "PHOTO": "A 919",
     "PHOTO_URL": "https://drive.google.com/file/d/1lZMcMhVHef1HpFFeWuOXuqBU_znVr1vW/view?usp=sharing",
     "PRICE": "232.70",
-    "QTY": 15,
+    "QTY": 13,
     "STATUS": "Limited",
     "rowColor": "",
     "statusBgColor": "#FFF2CC",
