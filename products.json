@@ -218,11 +218,11 @@
     "PHOTO": "ROCK 515",
     "PHOTO_URL": "https://drive.google.com/file/d/1FwBHeY-UI3a4fplR_U-cnlly1MNYkCfU/view?usp=sharing",
     "PRICE": "90.00",
-    "QTY": 1,
-    "STATUS": "Very Limited",
+    "QTY": 5,
+    "STATUS": "Limited",
     "rowColor": "",
-    "statusBgColor": "#FFC7CE",
-    "statusFontColor": "#9C0006"
+    "statusBgColor": "#FFF2CC",
+    "statusFontColor": "#000000"
   },
   {
     "sku": "TYRE-38-APLUS-165-55R14-A609-72H-Y26",
@@ -263,7 +263,7 @@
     "PHOTO": "ASTRAR R2",
     "PHOTO_URL": "https://drive.google.com/file/d/1MyuHT8_66Q3GGKMyPkGHrx8ltMZCXNGS/view?usp=sharing",
     "PRICE": "91.30",
-    "QTY": 96,
+    "QTY": 92,
     "STATUS": "Limited",
     "rowColor": "",
     "statusBgColor": "#FFF2CC",
