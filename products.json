@@ -150,21 +150,6 @@
     "statusFontColor": "#000000"
   },
   {
-    "sku": "TYRE-29-ROCKBLADE-175-70R13-ROCK-555-82T-Y26",
-    "Brand": "ROCKBLADE",
-    "DisplayBrand": "ROCKBLADE",
-    "CategoryBrand": "ROCKBLADE",
-    "Product Descriptions": "175/70R13 ROCK 555 (82T) [Y26]",
-    "PHOTO": "ROCK 555",
-    "PHOTO_URL": "https://drive.google.com/file/d/1AGefqjTD_URkGJQ1sgzzEj6NqOqmxzYp/view?usp=sharing",
-    "PRICE": "87.90",
-    "QTY": 1,
-    "STATUS": "Very Limited",
-    "rowColor": "#DFEBF7",
-    "statusBgColor": "#FFC7CE",
-    "statusFontColor": "#9C0006"
-  },
-  {
     "sku": "TYRE-32-ROCKBLADE-175-70R13-ROCK-515-82T-Y26",
     "Brand": "ROCKBLADE",
     "DisplayBrand": "ROCKBLADE",
@@ -5308,21 +5293,6 @@
     "rowColor": "#E2F0D9",
     "statusBgColor": "#FFF2CC",
     "statusFontColor": "#000000"
-  },
-  {
-    "sku": "TYRE-779-ROCKBLADE-285-45R19-ROCK-525-111V-XL-Y26",
-    "Brand": "ROCKBLADE",
-    "DisplayBrand": "ROCKBLADE",
-    "CategoryBrand": "ROCKBLADE",
-    "Product Descriptions": "285/45R19 ROCK 525 (111V XL) [Y26]",
-    "PHOTO": "ROCK 525",
-    "PHOTO_URL": "https://drive.google.com/file/d/11ethJHnz0zyaKVYOhh_pDVveaiFonUin/view?usp=sharing",
-    "PRICE": "321.60",
-    "QTY": 1,
-    "STATUS": "Very Limited",
-    "rowColor": "",
-    "statusBgColor": "#FFC7CE",
-    "statusFontColor": "#9C0006"
   },
   {
     "sku": "TYRE-782-RAUFFAN-235-50R20-Z-AVANTAR-R7-104Y-XL-Y26",
