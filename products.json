@@ -2108,7 +2108,7 @@
     "PHOTO": "GENESYS XP1",
     "PHOTO_URL": "https://drive.google.com/file/d/1ABwbUo8ePJrqrKMCbqI4HhQADA5TRJtY/view?usp=sharing",
     "PRICE": "134.30",
-    "QTY": 46,
+    "QTY": 42,
     "STATUS": "Limited",
     "rowColor": "#DFEBF7",
     "statusBgColor": "#FFF2CC",
@@ -2363,11 +2363,11 @@
     "PHOTO": "ASTRAR R2",
     "PHOTO_URL": "https://drive.google.com/file/d/1MyuHT8_66Q3GGKMyPkGHrx8ltMZCXNGS/view?usp=sharing",
     "PRICE": "140.30",
-    "QTY": 7,
-    "STATUS": "Limited",
+    "QTY": 1,
+    "STATUS": "Very Limited",
     "rowColor": "",
-    "statusBgColor": "#FFF2CC",
-    "statusFontColor": "#000000"
+    "statusBgColor": "#FFC7CE",
+    "statusFontColor": "#9C0006"
   },
   {
     "sku": "TYRE-374-APLUS-215-65R16C-A867-109-107T-Y26",
@@ -4388,7 +4388,7 @@
     "PHOTO": "ROCK 737 A/T",
     "PHOTO_URL": "https://drive.google.com/file/d/1CQUgjZGI8oe8G3NfpOsxyDLHWsuci2g3/view?usp=sharing",
     "PRICE": "296.30",
-    "QTY": 37,
+    "QTY": 33,
     "STATUS": "Limited",
     "rowColor": "#DFEBF7",
     "statusBgColor": "#FFF2CC",
